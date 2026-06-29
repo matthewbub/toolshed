@@ -24,6 +24,7 @@
   },
   "prettier": "@matthewbub/prettier-config",
   "devDependencies": {
+    "@changesets/cli": "2.31.0",
     "@matthewbub/eslint-config": "workspace:*",
     "@matthewbub/prettier-config": "workspace:*",
     "eslint": "catalog:",

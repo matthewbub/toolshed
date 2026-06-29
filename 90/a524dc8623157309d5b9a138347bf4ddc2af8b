@@ -1,0 +1,38 @@
+packages/eslint-config/index.mjs
+  s_9ffc463f36c508::t_24ce6087e0c94d 10
+packages/prettier-config/package.json
+  s_9ffc463f36c508::t_f13d117f78ee03 4-5
+.changeset/shaky-pugs-taste.md
+  s_9ffc463f36c508::t_43cfd9368e0a5c 2,5
+package.json
+  s_9ffc463f36c508::t_cbd29f30bdf2dd 3,5-14,25-46,53-78
+packages/eslint-config/package.json
+  s_9ffc463f36c508::t_29f9af16e35df8 4-5
+eslint.config.mjs
+  s_9ffc463f36c508::t_dff1770bf8c0f2 1-2
+.changeset/config.json
+  s_9ffc463f36c508::t_d341bb262df036 7
+packages/prettier-config/README.md
+  s_9ffc463f36c508::t_30fe322a09339f 1,3,8,17,24
+packages/eslint-config/README.md
+  s_9ffc463f36c508::t_8dbb60818ae5f8 15-23
+  s_9ffc463f36c508::t_6187dc5db48112 1,3,8,24-25,31,42
+pnpm-lock.yaml
+  s_9ffc463f36c508::t_889325550b3b10 49-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "90a524dc8623157309d5b9a138347bf4ddc2af8b",
+  "prompts": {},
+  "sessions": {
+    "s_9ffc463f36c508": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fb7208e8-2cd2-46f0-8ef8-da3ecfc06077",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "matéo! <6matbub@gmail.com>"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+node_modules/
+.turbo/
+dist/
+out/
+coverage/
+*.tsbuildinfo
+
+# Logs
+npm-debug.log*
+.pnpm-debug.log*
+
+# Editor / OS
+.DS_Store
+
+# Env
+.env*
+!.env.example

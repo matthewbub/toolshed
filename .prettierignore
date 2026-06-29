@@ -1,0 +1,11 @@
+# Single source of truth for all workspaces — referenced via `--ignore-path` in
+# each workspace's `prettier` script. Prettier only reads ignore files from its
+# cwd, so a root-only file wouldn't cover per-package runs otherwise.
+
+# Build & generated artifacts:
+.turbo/
+dist/
+out/
+coverage/
+node_modules/
+pnpm-lock.yaml

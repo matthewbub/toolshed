@@ -1,0 +1,63 @@
+{
+  "name": "@matthewbub/eslint-config",
+  "version": "0.1.0",
+  "description": "Shared flat ESLint config presets (base, react, vite, next, hono, storybook) plus package.json / pnpm-catalog exact-version governance.",
+  "keywords": [
+    "eslint",
+    "eslintconfig",
+    "eslint-config",
+    "flat-config",
+    "config"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "author": "matthewbub",
+  "homepage": "https://github.com/matthewbub/toolshed/tree/main/packages/eslint-config#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/matthewbub/toolshed.git",
+    "directory": "packages/eslint-config"
+  },
+  "exports": {
+    ".": "./index.mjs",
+    "./base": "./base.mjs",
+    "./react": "./react.mjs",
+    "./vite": "./vite.mjs",
+    "./next": "./next.mjs",
+    "./hono": "./hono.mjs",
+    "./storybook": "./storybook.mjs",
+    "./package-json": "./package-json.mjs",
+    "./plugin": "./plugin/index.mjs"
+  },
+  "files": [
+    "*.mjs",
+    "plugin/**/*.mjs",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "prettier": "@matthewbub/prettier-config",
+  "scripts": {
+    "prettier": "prettier --write . --ignore-path ../../.prettierignore"
+  },
+  "dependencies": {
+    "@eslint/js": "catalog:",
+    "@eslint/json": "catalog:",
+    "eslint-config-next": "catalog:",
+    "eslint-config-prettier": "catalog:",
+    "eslint-plugin-react-hooks": "catalog:",
+    "eslint-plugin-react-refresh": "catalog:",
+    "eslint-plugin-storybook": "catalog:",
+    "globals": "catalog:",
+    "typescript-eslint": "catalog:",
+    "yaml-eslint-parser": "catalog:"
+  },
+  "peerDependencies": {
+    "eslint": "catalog:"
+  },
+  "devDependencies": {
+    "@matthewbub/prettier-config": "workspace:*",
+    "prettier": "catalog:"
+  }
+}

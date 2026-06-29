@@ -1,0 +1,33 @@
+{
+  "name": "@matthewbub/toolshed",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "a digital toolshed",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/matthewbub/toolshed.git"
+  },
+  "author": "matthewbub",
+  "license": "MIT",
+  "packageManager": "pnpm@10.11.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "turbo run prettier",
+    "format:check": "prettier --check . --ignore-path .prettierignore",
+    "check": "turbo run lint && pnpm format:check",
+    "release": "pnpm -r publish --access public"
+  },
+  "prettier": "@matthewbub/prettier-config",
+  "devDependencies": {
+    "@matthewbub/eslint-config": "workspace:*",
+    "@matthewbub/prettier-config": "workspace:*",
+    "eslint": "catalog:",
+    "prettier": "catalog:",
+    "turbo": "2.9.18"
+  }
+}

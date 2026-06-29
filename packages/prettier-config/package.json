@@ -1,0 +1,37 @@
+{
+  "name": "@matthewbub/prettier-config",
+  "version": "0.1.0",
+  "description": "Shared Prettier configuration.",
+  "keywords": [
+    "prettier",
+    "prettier-config",
+    "config"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "author": "matthewbub",
+  "homepage": "https://github.com/matthewbub/toolshed/tree/main/packages/prettier-config#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/matthewbub/toolshed.git",
+    "directory": "packages/prettier-config"
+  },
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "prettier": "catalog:"
+  },
+  "scripts": {
+    "prettier": "prettier --write . --ignore-path ../../.prettierignore"
+  },
+  "devDependencies": {
+    "prettier": "catalog:"
+  }
+}

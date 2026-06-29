@@ -1,0 +1,21 @@
+packages:
+  - "packages/*"
+
+# Single source of truth for versions shared across workspace packages.
+# Reference an entry with "catalog:" in a package's dependencies. Every version
+# is pinned exactly (no "^"/"~" ranges) so installs are fully reproducible, and
+# `pnpm publish` rewrites each "catalog:" specifier to the resolved version.
+catalog:
+  # Linting / formatting
+  eslint: 9.39.4
+  "@eslint/js": 9.39.4
+  "@eslint/json": 2.0.0
+  typescript-eslint: 8.62.0
+  eslint-config-next: 16.2.7
+  eslint-config-prettier: 10.1.8
+  eslint-plugin-react-hooks: 7.1.1
+  eslint-plugin-react-refresh: 0.5.2
+  eslint-plugin-storybook: 10.4.4
+  globals: 17.6.0
+  yaml-eslint-parser: 2.0.0
+  prettier: 3.8.3

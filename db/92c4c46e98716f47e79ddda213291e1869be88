@@ -1,0 +1,14 @@
+.changeset/README.md
+  h_60217558a7e2ad 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "db92c4c46e98716f47e79ddda213291e1869be88",
+  "prompts": {},
+  "humans": {
+    "h_60217558a7e2ad": {
+      "author": "matéo! <6matbub@gmail.com>"
+    }
+  }
+}

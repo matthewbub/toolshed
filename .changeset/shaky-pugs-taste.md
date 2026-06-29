@@ -1,6 +1,5 @@
 ---
-"@matthewbub/eslint-config": patch
-"@matthewbub/prettier-config": patch
+"@matthewbub/toolshed": minor
 ---
 
-init
+Consolidate the ESLint presets and Prettier config into a single `@matthewbub/toolshed` package, exposed via subpath exports (`@matthewbub/toolshed/eslint-config`, `@matthewbub/toolshed/eslint-config/<preset>`, `@matthewbub/toolshed/prettier-config`).

@@ -1,32 +1,34 @@
-# @matthewbub/eslint-config
+# @matthewbub/toolshed/eslint-config
 
-Shared [flat-config](https://eslint.org/docs/latest/use/configure/configuration-files) ESLint presets, plus exact-version governance for `package.json` and the pnpm `catalog:`.
+Shared [flat-config](https://eslint.org/docs/latest/use/configure/configuration-files) ESLint presets, plus exact-version governance for `package.json` and the pnpm `catalog:`. Shipped as part of [`@matthewbub/toolshed`](../../README.md).
 
 ## Install
 
 ```sh
-npm install --save-dev @matthewbub/eslint-config eslint
+npm install --save-dev @matthewbub/toolshed eslint
 ```
 
 ## Presets
 
 Each preset is a factory you spread into your flat config. Pass `tsconfigRootDir: import.meta.dirname` when you want type-aware parsing rooted at the config file.
 
-| Export                                         | Use for                                                            |
-| ---------------------------------------------- | ------------------------------------------------------------------ |
-| `base` (`/base`)                               | Any TS project — JS + typescript-eslint recommended + house style. |
-| `react` (`/react`)                             | React libraries — `base` + react-hooks.                            |
-| `vite` (`/vite`)                               | Vite + React apps — `react` + react-refresh (Fast Refresh).        |
-| `next` (`/next`)                               | Next.js apps — core-web-vitals + typescript, Prettier-deferred.    |
-| `hono` (`/hono`)                               | Hono / Cloudflare Worker source — `base` + worker globals.         |
-| `storybook` (`/storybook`)                     | `vite` + eslint-plugin-storybook.                                  |
-| `packageJson`, `pnpmCatalog` (`/package-json`) | Exact-version governance (see below).                              |
+| Export                                                       | Use for                                                            |
+| ------------------------------------------------------------ | ------------------------------------------------------------------ |
+| `base` (`/eslint-config/base`)                               | Any TS project — JS + typescript-eslint recommended + house style. |
+| `react` (`/eslint-config/react`)                             | React libraries — `base` + react-hooks.                            |
+| `vite` (`/eslint-config/vite`)                               | Vite + React apps — `react` + react-refresh (Fast Refresh).        |
+| `next` (`/eslint-config/next`)                               | Next.js apps — core-web-vitals + typescript, Prettier-deferred.    |
+| `hono` (`/eslint-config/hono`)                               | Hono / Cloudflare Worker source — `base` + worker globals.         |
+| `storybook` (`/eslint-config/storybook`)                     | `vite` + eslint-plugin-storybook.                                  |
+| `packageJson`, `pnpmCatalog` (`/eslint-config/package-json`) | Exact-version governance (see below).                              |
+
+The presets are also re-exported as named members of `@matthewbub/toolshed/eslint-config` (except `next`, which loads the `next` package eagerly — import it from `@matthewbub/toolshed/eslint-config/next`).
 
 ### Example: a Vite app
 
 ```js
 // eslint.config.mjs
-import {vite} from "@matthewbub/eslint-config/vite";
+import {vite} from "@matthewbub/toolshed/eslint-config/vite";
 
 export default vite({tsconfigRootDir: import.meta.dirname});
 ```
@@ -37,7 +39,7 @@ Enforces exact versions (no `^`/`~`/ranges) across every `package.json` and the 
 
 ```js
 // eslint.config.mjs
-import {packageJson, pnpmCatalog} from "@matthewbub/eslint-config/package-json";
+import {packageJson, pnpmCatalog} from "@matthewbub/toolshed/eslint-config/package-json";
 
 export default [...packageJson(), ...pnpmCatalog()];
 ```

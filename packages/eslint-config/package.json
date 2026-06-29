@@ -1,7 +1,8 @@
 {
   "name": "@matthewbub/eslint-config",
   "version": "0.1.0",
-  "description": "Shared flat ESLint config presets (base, react, vite, next, hono, storybook) plus package.json / pnpm-catalog exact-version governance.",
+  "private": true,
+  "description": "Source for the @matthewbub/toolshed/eslint-config presets. Published as part of @matthewbub/toolshed, not on its own.",
   "keywords": [
     "eslint",
     "eslintconfig",
@@ -29,15 +30,6 @@
     "./package-json": "./package-json.mjs",
     "./plugin": "./plugin/index.mjs"
   },
-  "files": [
-    "*.mjs",
-    "plugin/**/*.mjs",
-    "README.md"
-  ],
-  "publishConfig": {
-    "access": "public"
-  },
-  "prettier": "@matthewbub/prettier-config",
   "scripts": {
     "prettier": "prettier --write . --ignore-path ../../.prettierignore"
   },
@@ -57,7 +49,6 @@
     "eslint": "catalog:"
   },
   "devDependencies": {
-    "@matthewbub/prettier-config": "workspace:*",
     "prettier": "catalog:"
   }
 }

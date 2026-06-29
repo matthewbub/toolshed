@@ -1,5 +1,5 @@
-import {packageJson, pnpmCatalog} from "@matthewbub/eslint-config/package-json";
-import {globalRules} from "@matthewbub/eslint-config/base";
+import {packageJson, pnpmCatalog} from "@matthewbub/toolshed/eslint-config/package-json";
+import {globalRules} from "@matthewbub/toolshed/eslint-config/base";
 
 export default [
   {

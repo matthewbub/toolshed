@@ -1,7 +1,8 @@
 {
   "name": "@matthewbub/prettier-config",
   "version": "0.1.0",
-  "description": "Shared Prettier configuration.",
+  "private": true,
+  "description": "Source for @matthewbub/toolshed/prettier-config. Published as part of @matthewbub/toolshed, not on its own.",
   "keywords": [
     "prettier",
     "prettier-config",
@@ -18,12 +19,6 @@
   },
   "exports": {
     ".": "./index.mjs"
-  },
-  "files": [
-    "index.mjs"
-  ],
-  "publishConfig": {
-    "access": "public"
   },
   "peerDependencies": {
     "prettier": "catalog:"

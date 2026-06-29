@@ -1,9 +1,17 @@
 {
   "name": "@matthewbub/toolshed",
-  "version": "0.0.0",
-  "private": true,
+  "version": "0.1.0",
   "type": "module",
-  "description": "a digital toolshed",
+  "description": "a digital toolshed — shared ESLint presets and Prettier config",
+  "keywords": [
+    "eslint",
+    "eslint-config",
+    "flat-config",
+    "prettier",
+    "prettier-config",
+    "config"
+  ],
+  "homepage": "https://github.com/matthewbub/toolshed#readme",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/matthewbub/toolshed.git"
@@ -14,19 +22,63 @@
   "engines": {
     "node": ">=20"
   },
+  "exports": {
+    "./eslint-config": "./packages/eslint-config/index.mjs",
+    "./eslint-config/base": "./packages/eslint-config/base.mjs",
+    "./eslint-config/react": "./packages/eslint-config/react.mjs",
+    "./eslint-config/vite": "./packages/eslint-config/vite.mjs",
+    "./eslint-config/next": "./packages/eslint-config/next.mjs",
+    "./eslint-config/hono": "./packages/eslint-config/hono.mjs",
+    "./eslint-config/storybook": "./packages/eslint-config/storybook.mjs",
+    "./eslint-config/package-json": "./packages/eslint-config/package-json.mjs",
+    "./eslint-config/plugin": "./packages/eslint-config/plugin/index.mjs",
+    "./prettier-config": "./packages/prettier-config/index.mjs"
+  },
+  "files": [
+    "packages/eslint-config/*.mjs",
+    "packages/eslint-config/plugin/**/*.mjs",
+    "packages/eslint-config/README.md",
+    "packages/prettier-config/index.mjs",
+    "packages/prettier-config/README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "turbo run prettier",
     "format:check": "prettier --check . --ignore-path .prettierignore",
     "check": "turbo run lint && pnpm format:check",
-    "release": "pnpm -r publish --access public"
+    "release": "pnpm publish --access public --no-git-checks"
   },
-  "prettier": "@matthewbub/prettier-config",
+  "prettier": "@matthewbub/toolshed/prettier-config",
+  "dependencies": {
+    "@eslint/js": "catalog:",
+    "@eslint/json": "catalog:",
+    "eslint-config-next": "catalog:",
+    "eslint-config-prettier": "catalog:",
+    "eslint-plugin-react-hooks": "catalog:",
+    "eslint-plugin-react-refresh": "catalog:",
+    "eslint-plugin-storybook": "catalog:",
+    "globals": "catalog:",
+    "typescript-eslint": "catalog:",
+    "yaml-eslint-parser": "catalog:"
+  },
+  "peerDependencies": {
+    "eslint": "catalog:",
+    "prettier": "catalog:"
+  },
+  "peerDependenciesMeta": {
+    "eslint": {
+      "optional": true
+    },
+    "prettier": {
+      "optional": true
+    }
+  },
   "devDependencies": {
     "@changesets/cli": "2.31.0",
-    "@matthewbub/eslint-config": "workspace:*",
-    "@matthewbub/prettier-config": "workspace:*",
     "eslint": "catalog:",
     "prettier": "catalog:",
     "turbo": "2.9.18"

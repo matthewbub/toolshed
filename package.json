@@ -2,7 +2,7 @@
   "name": "@matthewbub/toolshed",
   "version": "0.1.0",
   "type": "module",
-  "description": "a digital toolshed — shared ESLint presets and Prettier config",
+  "description": "a digital toolshed",
   "keywords": [
     "eslint",
     "eslint-config",

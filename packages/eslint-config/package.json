@@ -1,6 +1,6 @@
 {
   "name": "@matthewbub/eslint-config",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Source for the @matthewbub/toolshed/eslint-config presets. Published as part of @matthewbub/toolshed, not on its own.",
   "keywords": [
@@ -24,6 +24,7 @@
     "./base": "./base.mjs",
     "./react": "./react.mjs",
     "./vite": "./vite.mjs",
+    "./astro": "./astro.mjs",
     "./next": "./next.mjs",
     "./hono": "./hono.mjs",
     "./storybook": "./storybook.mjs",
@@ -38,6 +39,7 @@
     "@eslint/json": "catalog:",
     "eslint-config-next": "catalog:",
     "eslint-config-prettier": "catalog:",
+    "eslint-plugin-astro": "catalog:",
     "eslint-plugin-react-hooks": "catalog:",
     "eslint-plugin-react-refresh": "catalog:",
     "eslint-plugin-storybook": "catalog:",

@@ -1,6 +1,6 @@
 {
   "name": "@matthewbub/toolshed",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "description": "a digital toolshed",
   "keywords": [
@@ -27,6 +27,7 @@
     "./eslint-config/base": "./packages/eslint-config/base.mjs",
     "./eslint-config/react": "./packages/eslint-config/react.mjs",
     "./eslint-config/vite": "./packages/eslint-config/vite.mjs",
+    "./eslint-config/astro": "./packages/eslint-config/astro.mjs",
     "./eslint-config/next": "./packages/eslint-config/next.mjs",
     "./eslint-config/hono": "./packages/eslint-config/hono.mjs",
     "./eslint-config/storybook": "./packages/eslint-config/storybook.mjs",
@@ -45,12 +46,15 @@
     "access": "public"
   },
   "scripts": {
+    "build": "turbo run build --filter=!@matthewbub/toolshed",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "turbo run prettier",
     "format:check": "prettier --check . --ignore-path .prettierignore",
     "check": "turbo run lint && pnpm format:check",
-    "release": "pnpm publish --access public --no-git-checks"
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release": "turbo run build --filter=!@matthewbub/toolshed && changeset publish"
   },
   "prettier": "@matthewbub/toolshed/prettier-config",
   "dependencies": {
@@ -58,6 +62,7 @@
     "@eslint/json": "catalog:",
     "eslint-config-next": "catalog:",
     "eslint-config-prettier": "catalog:",
+    "eslint-plugin-astro": "catalog:",
     "eslint-plugin-react-hooks": "catalog:",
     "eslint-plugin-react-refresh": "catalog:",
     "eslint-plugin-storybook": "catalog:",

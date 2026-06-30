@@ -17,6 +17,7 @@ Each preset is a factory you spread into your flat config. Pass `tsconfigRootDir
 | `base` (`/eslint-config/base`)                               | Any TS project — JS + typescript-eslint recommended + house style. |
 | `react` (`/eslint-config/react`)                             | React libraries — `base` + react-hooks.                            |
 | `vite` (`/eslint-config/vite`)                               | Vite + React apps — `react` + react-refresh (Fast Refresh).        |
+| `astro` (`/eslint-config/astro`)                             | Astro + React apps — `react` islands + eslint-plugin-astro.        |
 | `next` (`/eslint-config/next`)                               | Next.js apps — core-web-vitals + typescript, Prettier-deferred.    |
 | `hono` (`/eslint-config/hono`)                               | Hono / Cloudflare Worker source — `base` + worker globals.         |
 | `storybook` (`/eslint-config/storybook`)                     | `vite` + eslint-plugin-storybook.                                  |
@@ -31,6 +32,17 @@ The presets are also re-exported as named members of `@matthewbub/toolshed/eslin
 import {vite} from "@matthewbub/toolshed/eslint-config/vite";
 
 export default vite({tsconfigRootDir: import.meta.dirname});
+```
+
+### Example: an Astro app
+
+Lints `.astro` components (via eslint-plugin-astro) alongside `.ts`/`.tsx` React islands:
+
+```js
+// eslint.config.mjs
+import {astro} from "@matthewbub/toolshed/eslint-config/astro";
+
+export default astro({tsconfigRootDir: import.meta.dirname});
 ```
 
 ### Example: repo-root version governance

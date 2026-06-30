@@ -1,5 +1,5 @@
 import {packageJson, pnpmCatalog} from "@matthewbub/toolshed/eslint-config/package-json";
-import {globalRules} from "@matthewbub/toolshed/eslint-config/base";
+import {base, globalRules} from "@matthewbub/toolshed/eslint-config/base";
 
 export default [
   {
@@ -11,4 +11,8 @@ export default [
     files: ["**/*.mjs"],
     rules: globalRules,
   },
+  ...base({
+    files: ["packages/init-formatters/src/**/*.{ts,tsx}", "packages/init-formatters/tsup.config.ts"],
+    tsconfigRootDir: import.meta.dirname,
+  }),
 ];

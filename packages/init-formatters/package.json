@@ -1,0 +1,47 @@
+{
+  "name": "@matthewbub/init-formatters",
+  "version": "0.2.0",
+  "description": "Scaffold a repo onto the @matthewbub/toolshed ESLint + Prettier configs: patches package.json and writes the config files, predictably and idempotently.",
+  "keywords": [
+    "eslint",
+    "prettier",
+    "config",
+    "scaffold",
+    "init",
+    "cli"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "author": "matthewbub",
+  "homepage": "https://github.com/matthewbub/toolshed/tree/main/packages/init-formatters#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/matthewbub/toolshed.git",
+    "directory": "packages/init-formatters"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "init-formatters": "./dist/index.mjs"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsup",
+    "prepack": "pnpm build",
+    "prettier": "prettier --write . --ignore-path ../../.prettierignore"
+  },
+  "devDependencies": {
+    "@types/node": "26.0.1",
+    "commander": "15.0.0",
+    "inquirer": "14.0.2",
+    "tsup": "8.5.1",
+    "typescript": "6.0.3"
+  }
+}

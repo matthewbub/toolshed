@@ -1,0 +1,14 @@
+package.json
+  h_60217558a7e2ad 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "248ad4fae61fa32eae2834c8a61560067b09728e",
+  "prompts": {},
+  "humans": {
+    "h_60217558a7e2ad": {
+      "author": "matéo! <6matbub@gmail.com>"
+    }
+  }
+}
